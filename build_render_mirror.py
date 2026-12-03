@@ -9,7 +9,7 @@ import subprocess
 
 
 RELEASES = "https://github.com/xia-skot/TidalIsle-Releases/releases"
-ARCHIVE = ("1.2.2.3", "1.2.2.4", "1.2.2.5", "1.2.3.1", "1.2.3.2", "1.2.3.3")
+ARCHIVE = ("1.2.2.3", "1.2.2.4", "1.2.2.5", "1.2.3.1", "1.2.3.2", "1.2.3.3", "1.2.3.4")
 SITE = os.environ["RENDER_EXTERNAL_URL"].rstrip("/")
 PUBLIC = Path("public")
 CURL = ["curl", "--fail", "--silent", "--show-error", "--location",
